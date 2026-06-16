@@ -18,7 +18,7 @@ function Navbar() {
   return (
     <nav className="navbar">
       <div className="logo">
-        <h2>🚀 Space Explorer</h2>
+        <h2> Space Explorer</h2>
       </div>
 
       <div className="nav-links">

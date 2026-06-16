@@ -456,3 +456,35 @@ form button:hover {
   padding: 5px 10px;
   border-radius: 20px;
 }
+
+.home {
+  height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1920");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 15px;
+  max-width: 800px;
+  text-align: center;
+  color: white;
+}
+
+.overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.overlay p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
