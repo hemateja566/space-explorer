@@ -25,7 +25,7 @@ function Timeline() {
 
   return (
     <div className="timeline-page">
-      <h1>🚀 Mission Timeline</h1>
+      <h1>Mission Timeline</h1>
 
       {missions.map((mission) => (
         <div
